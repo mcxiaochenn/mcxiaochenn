@@ -32,5 +32,6 @@ ip常驻浙江嘉兴，会说标准平湖话😡
 
 [![GitHub Roast](https://githubroast.dev/api/card/mcxiaochenn)](https://githubroast.dev/u/mcxiaochenn)
 
-### 支持一下
-[为爱发电](https://blog.mcxiaochen.top/sponsors/)
+### 捐赠
+[博客](https://blog.mcxiaochen.top/sponsors/)
+[爱发电](https://ifdian.net/a/chendusk)
