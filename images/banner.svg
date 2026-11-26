@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" font-family="ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, 'Microsoft YaHei', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e1614"/>
+      <stop offset="55%" stop-color="#0c1311"/>
+      <stop offset="100%" stop-color="#091009"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0.12" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#13c097" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#13c097" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.95" cy="0.9" r="0.5">
+      <stop offset="0%" stop-color="#3a93e6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#3a93e6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#96a29d" opacity="0.10"/>
+    </pattern>
+    <linearGradient id="underline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#13c097"/>
+      <stop offset="45%" stop-color="#00b07e"/>
+      <stop offset="80%" stop-color="#3a93e6"/>
+      <stop offset="100%" stop-color="#3a93e6" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#dots)"/>
+  <rect width="1280" height="320" fill="url(#glowL)"/>
+  <rect width="1280" height="320" fill="url(#glowR)"/>
+
+  <!-- 左侧主信息 -->
+  <g>
+    <text x="72" y="88" font-size="22" fill="#13c097">$ whoami</text>
+    <text x="72" y="168" font-size="76" font-weight="700" fill="#e3eae7" letter-spacing="2">ChenDusk</text>
+    <!-- 名字下划短线 -->
+    <rect x="74" y="186" width="120" height="4" rx="2" fill="#13c097"/>
+    <text x="72" y="232" font-size="27" fill="#e3eae7">陆逸尘 <tspan fill="#697570">·</tspan> <tspan fill="#13c097">平湖技师学院</tspan></text>
+    <text x="72" y="272" font-size="20" fill="#96a29d">aka 辰渊尘 / mcxiaochenn · 内容偏技术向和保姆级</text>
+  </g>
+
+  <!-- 右侧终端窗 -->
+  <g transform="translate(760, 56)">
+    <rect x="0" y="0" width="452" height="212" rx="12" fill="#111b17" stroke="#17221e" stroke-width="1.5"/>
+    <!-- 标题栏 -->
+    <line x1="0" y1="38" x2="452" y2="38" stroke="#17221e" stroke-width="1.5"/>
+    <circle cx="24" cy="19" r="5.5" fill="#f14d4c"/>
+    <circle cx="46" cy="19" r="5.5" fill="#dca400"/>
+    <circle cx="68" cy="19" r="5.5" fill="#00be6a"/>
+    <text x="226" y="24" font-size="13" fill="#697570" text-anchor="middle">zsh — chendusk</text>
+    <!-- 终端内容 -->
+    <text x="24" y="76" font-size="17"><tspan fill="#13c097">$ </tspan><tspan fill="#e3eae7">cat .motto</tspan></text>
+    <text x="24" y="104" font-size="17" fill="#96a29d">有志不在年高，无志空活百岁</text>
+    <text x="24" y="144" font-size="17"><tspan fill="#13c097">$ </tspan><tspan fill="#e3eae7">uptime</tspan></text>
+    <text x="24" y="172" font-size="17" fill="#96a29d">2023 年至今 · 仍在折腾</text>
+    <!-- 光标 -->
+    <rect x="24" y="188" width="10" height="4" fill="#13c097" opacity="0.85"/>
+  </g>
+
+  <!-- 底部渐变线 -->
+  <rect x="0" y="314" width="1280" height="6" fill="url(#underline)"/>
+  <!-- 角落点缀 -->
+  <g opacity="0.9">
+    <rect x="1196" y="28" width="10" height="10" rx="2" fill="#13c097"/>
+    <rect x="1216" y="28" width="10" height="10" rx="2" fill="#3a93e6" opacity="0.7"/>
+    <rect x="1236" y="28" width="10" height="10" rx="2" fill="#dca400" opacity="0.5"/>
+  </g>
+</svg>
