@@ -23,7 +23,9 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,rust,flutter,nodejs,astro,linux,docker,android,git,githubactions,vercel,cloudflare" alt="tech stack">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,rust,flutter,nodejs" alt="languages & runtime">
+  <br>
+  <img src="https://skillicons.dev/icons?i=astro,linux,docker,androidstudio,git,githubactions,vercel,cloudflare" alt="platform & toolchain">
 </p>
 
 ## 📊 GitHub Stats
