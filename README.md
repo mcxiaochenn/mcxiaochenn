@@ -32,15 +32,16 @@
 
 <p align="center">
   <a href="https://github.com/mcxiaochenn">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=mcxiaochenn&show_icons=true&hide_border=true&bg_color=0C1311&title_color=13C097&icon_color=13C097&text_color=96A29D&ring_color=00B07E" alt="github stats">
-  </a>
-  <a href="https://github.com/mcxiaochenn">
-    <img height="165" src="https://streak-stats.demolab.com?user=mcxiaochenn&background=0C1311&border=17221E&stroke=17221E&ring=00B07E&fire=13C097&currStreakNum=E3EAE7&sideNums=E3EAE7&currStreakLabel=96A29D&sideLabels=96A29D&dates=697570" alt="github streak">
+    <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mcxiaochenn&bg_color=0C1311&title_color=13C097&text_color=96A29D&border_color=17221E" alt="github stats">
+  </a><a href="https://github.com/mcxiaochenn">
+    <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mcxiaochenn&bg_color=0C1311&title_color=13C097&text_color=96A29D&border_color=17221E" alt="top languages">
   </a>
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mcxiaochenn&layout=compact&hide_border=true&bg_color=0C1311&title_color=13C097&text_color=96A29D" alt="top langs">
+  <a href="https://github.com/mcxiaochenn">
+    <img src="https://streak-stats.demolab.com?user=mcxiaochenn&background=0C1311&border=17221E&stroke=17221E&ring=00B07E&fire=13C097&currStreakNum=E3EAE7&sideNums=E3EAE7&currStreakLabel=96A29D&sideLabels=96A29D&dates=697570" alt="github streak">
+  </a>
 </p>
 
 <div align="center">
